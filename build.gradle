@@ -63,7 +63,7 @@ static String versionOf(String dependencySpec) {
 ext {
     deps = [
         gocdPluginApi      : 'cd.go.plugin:go-plugin-api:26.2.0',
-        gocdPluginBase     : 'cd.go.plugin.base:gocd-plugin-base:2.0.3',
+        gocdPluginBase     : 'cd.go.plugin.base:gocd-plugin-base:2.0.4',
         kubernetesClientApi: 'io.fabric8:kubernetes-client-api:8.0.0',
     ]
 
